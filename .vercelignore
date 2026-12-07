@@ -1,0 +1,16 @@
+# Bỏ qua các thư mục và kịch bản nguồn chưa dùng hoặc chỉ chạy offline cục bộ
+.git
+__pycache__
+courses
+courses_vn
+*.py
+*.bat
+catalog.json
+catalog_summary.txt
+gdpt2018.json
+README.md
+README.zh-CN.md
+LICENSE
+THIRD_PARTY_NOTICES.md
+HUONG_DAN_NAP_NOI_DUNG_MO_RONG.md
+thu_vien_vn/model_viewer_template.html

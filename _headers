@@ -1,0 +1,19 @@
+/*.glb
+  Content-Type: model/gltf-binary
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/*.gltf
+  Content-Type: model/gltf+json
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/covers/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/design/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/co-the-nguoi/assets/*
+  Cache-Control: public, max-age=31536000, immutable
